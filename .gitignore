@@ -1,0 +1,4 @@
+out_*/
+selftest_out/
+selftest_work/
+*.log
