@@ -8,7 +8,7 @@
 | SMB 署名 | 外向き・内向きの SMB 接続は署名が既定で必須(Windows 11 24H2 と Windows Server 2025 から) | [SMB security hardening](https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-security-hardening) / [SMB signing](https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-signing) |
 | NTLMv1 | 削除 | [Removed/deprecated features in WS2025](https://learn.microsoft.com/windows-server/get-started/removed-deprecated-features-windows-server-2025) |
 | TLS 1.0/1.1 | 既定で無効 | [Deprecated features](https://learn.microsoft.com/en-us/windows-server/get-started/deprecated-features) |
-| WMIC | Server 2025 ではオプション機能(DISM で追加)。Win11 では 2026年に完全削除 | 同上 / [KB5067470](https://support.microsoft.com/help/5067470) |
+| WMIC | Windows 11 では 2026年9月の更新までに削除済み(FoD としても提供終了)。Windows Server 2025 は Microsoft の該当ページの対象から外れた(2026-08-26 改訂)が、将来の扱いは不確かなので、PowerShell(Get-CimInstance)へ置き換えておくのが安全 | [KB5067470](https://support.microsoft.com/help/5067470) |
 | PowerShell 2.0 | 2025年9月の更新で Server 2025 から削除 | [KB5065506](https://support.microsoft.com/help/5065506) |
 | VBScript | オプション機能として存在。将来 既定で無効 → 削除予定 | [Deprecated features](https://learn.microsoft.com/en-us/windows-server/get-started/deprecated-features) |
 | SMTP サーバー機能 | 削除(OS内に代替なし) | [Removed features](https://learn.microsoft.com/windows-server/get-started/removed-deprecated-features-windows-server-2025) |
